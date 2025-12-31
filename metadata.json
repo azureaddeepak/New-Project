@@ -1,0 +1,5 @@
+{
+  "name": "PricePal AI - Shopping Assistant",
+  "description": "A sophisticated AI-powered chatbot that helps you find the best products at the lowest prices by searching across major e-commerce platforms using real-time Google Search grounding.",
+  "requestFramePermissions": []
+}
